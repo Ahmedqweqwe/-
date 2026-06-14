@@ -1,0 +1,6 @@
+{
+  "name": "Wi-Fi PC Remote Control Hub",
+  "description": "An interactive development companion that generates and simulates Wi-Fi Socket remote control code for Python servers and Android Kotlin clients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
